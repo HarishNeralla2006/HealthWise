@@ -1,3 +1,5 @@
+Try Now:
+https://health-wise-one.vercel.app/
 🤖 Holistic Wellness Advisor
 
 A proof-of-concept for a generative AI model designed to provide smart, context-aware, and holistic wellness suggestions based on a user's health condition and time of day.
